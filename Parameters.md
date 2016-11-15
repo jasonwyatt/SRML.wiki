@@ -4,21 +4,21 @@ The following primitive types can be used as parameter values with SRML:
 
 <dl>
     <dt>boolean</dt>
-    <dd>`true` or `false`</dd>
+    <dd><code>true</code> or <code>false</code></dd>
     <dt>byte</dt>
-    <dd>`byte(value)`, where `value` is a valid `byte` in Java.</dd>
+    <dd><code>byte(value)<code>, where <code>value</code> is a valid <code>byte</code> in Java.</dd>
     <dt>short</dt>
-    <dd>`short(value)`, where `value` is a valid `short` in Java.</dd>
+    <dd><code>short(value)<code>, where <code>value</code> is a valid <code>short</code> in Java.</dd>
     <dt>int</dt>
-    <dd>`int(value)`, where `value` is a valid `int` in Java.</dd>
+    <dd><code>int(value)<code>, where <code>value</code> is a valid <code>int</code> in Java.</dd>
     <dt>long</dt>
-    <dd>`long(value)`, where `value` is a valid `long` in Java.</dd>
+    <dd><code>long(value)<code>, where <code>value</code> is a valid <code>long</code> in Java.</dd>
     <dt>float</dt>
-    <dd>`float(value)`, where `value` is a valid `float` in Java.</dd>
+    <dd><code>float(value)<code>, where <code>value</code> is a valid <code>float</code> in Java.</dd>
     <dt>double</dt>
-    <dd>`double(value)`, where `value` is a valid `double` in Java.</dd>
+    <dd><code>double(value)<code>, where <code>value</code> is a valid <code>double</code> in Java.</dd>
     <dt>char</dt>
-    <dd>`char(value)`, where `char` is a valid `char` number value in Java <em>or</em> a single character.</dd>
+    <dd><code>char(value)</char>, where <code>value</code> is a valid <code>char</code> number value in Java <em>or</em> a single character.</dd>
 </dl>
 
 ### Strings
