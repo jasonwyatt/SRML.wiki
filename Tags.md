@@ -1,38 +1,38 @@
 SRML comes with several pre-defined tags. Learn how to use them here!
 
-### Bold
+## Bold
 
 ```xml
 <string name="bolded">Here's some {{b}}bold text{{/b}}!</string>
 ```
 
-### Italic
+## Italic
 
 ```xml
 <string name="italic">Here's some {{i}}italic text{{/i}}!</string>
 ```
 
-### Underline
+## Underline
 
 ```xml
 <string name="underlined">Here's some {{u}}underlined text{{/u}}!</string>
 ```
 
-### Strikethrough
+## Strikethrough
 
 ```xml
 <string name="struck_through">Here's some {{strike}}struck-through text{{/strike}}!</string>
 ```
 
-### Code
+## Code
 
 ```xml
 <string name="code">Say hello, code: {{code}}Hello World!{{/code}}</string>
 ```
 
-### Color
+## Color
 
-#### Parameters
+### Parameters
 
 At least one of the following is required:
 
@@ -47,7 +47,7 @@ At least one of the following is required:
     </dd>
 </dl>
 
-#### Examples
+### Examples
 
 ```xml
 <string name="fg_color">
@@ -62,24 +62,24 @@ At least one of the following is required:
 </string>
 ```
 
-### Link
+## Link
 
-#### Parameters
+### Parameters
 
 <dl>
     <dt><code>url</code> - <a href="./Parameters#strings">string</a></dt>
     <dd>The URL for the Link.. clearly.</dd>
 </dl>
 
-#### Example
+### Example
 
 ```xml
 <string name="link">Click {{link url=http://srml.jasonwyatt.co}}here{{/link}} for more...</string>
 ```
 
-### Intent
+## Intent
 
-#### Parameters
+### Parameters
 
 <dl>
     <dt><code>class</code> - <a href="./Parameters#strings">string</a></dt>
@@ -100,7 +100,7 @@ At least one of the following is required:
     </dd>
 </dl>
 
-#### Examples
+### Examples
 
 ```xml
 <string name="activity">
@@ -117,9 +117,9 @@ At least one of the following is required:
 </string>
 ```
 
-### Drawable
+## Drawable
 
-#### Parameters
+### Parameters
 
 <dl>
     <dt><code>res</code> - <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
@@ -134,14 +134,14 @@ At least one of the following is required:
     <dd>Either `baseline` or `bottom`. When not provided, the default value is `baseline`.</dd>
 </dl>
 
-##### Notes
+### Notes
 
 * *One* of `res` or `url` is required.
 * If `url` is provided, you must be sure a `SRMLImageLoader` has been passed to `SRML.setImageLoader()` before attempting to use the string resource.
 * Don't forget the empty space before the end of the tag: `{{drawable ... /}}`
 * The drawable tag can take some time to run, so it's best to use sparingly. Consider using one of the `android:drawable[Left|Right|Start|End]` attributes on your `TextView` where possible.
 
-#### Examples
+### Examples
 
 ```xml
 <string name="drawable_resource">
