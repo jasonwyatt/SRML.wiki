@@ -1,4 +1,4 @@
-### Primitives
+## Primitives
 
 The following primitive types can be used as parameter values with SRML:
 
@@ -21,7 +21,7 @@ The following primitive types can be used as parameter values with SRML:
     <dd><code>char(value)</char>, where <code>value</code> is a valid <code>char</code> number value in Java <em>or</em> a single character.</dd>
 </dl>
 
-### Strings
+## Strings
 
 String values for parameters are represented as follows:
 
@@ -31,7 +31,7 @@ param_name=`string with spaces`
 
 If your string value has no spaces, you are not required to wrap it in backticks.
 
-### Color Values
+## Color Values
 
 Values for parameters which require colors can take any of the following forms:
 
@@ -51,7 +51,7 @@ Values for parameters which require colors can take any of the following forms:
     </dd>
 </dl>
 
-### Dimensions
+## Dimensions
 
 The following formats are allowed for parameter values which require dimensions:
 
@@ -59,7 +59,7 @@ The following formats are allowed for parameter values which require dimensions:
 * Device-independent size: `16dp`
 * Scaled-device-independent size: `16sp`
 
-### Resource Identifiers
+## Resource Identifiers
 
 You may reference resource identifiers in tags which call for them.  For example:
 
