@@ -4,6 +4,8 @@
   * [Italic](Tags#italic)
   * [Underline](Tags#underline)
   * [Strikethrough](Tags#strikethrough)
+  * [Superscript](Tags#superscript)
+  * [Subscript](Tags#subscript)
   * [Code](Tags#code)
   * [Color](Tags#color)
   * [Link](Tags#link)
