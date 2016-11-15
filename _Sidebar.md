@@ -10,3 +10,4 @@
   * [Intent](Tags#intent)
   * [Drawable](Tags#drawable)
 * [Parameter Types](Parameters)
+* [Custom Tags](Custom Tags)
