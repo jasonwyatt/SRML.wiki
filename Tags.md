@@ -37,11 +37,11 @@ SRML comes with several pre-defined tags. Learn how to use them here!
 At least one of the following is required:
 
 <dl>
-    <dt><code>fg</code> - <a href="./Parameters#Color Value">color</a></dt>
+    <dt><code>fg</code> - <a href="./Parameters#color-values">color</a></dt>
     <dd>
         The foreground color of the text.
     </dd>
-    <dt><code>bg</code> - <a href="./Parameters#Color Value">color</a></dt>
+    <dt><code>bg</code> - <a href="./Parameters#color-values">color</a></dt>
     <dd>
         The background color of the text.
     </dd>
@@ -67,7 +67,7 @@ At least one of the following is required:
 #### Parameters
 
 <dl>
-    <dt><code>url</code> - <a href="./Parameters#Strings">string</a></dt>
+    <dt><code>url</code> - <a href="./Parameters#strings">string</a></dt>
     <dd>The URL for the Link.. clearly.</dd>
 </dl>
 
@@ -82,19 +82,19 @@ At least one of the following is required:
 #### Parameters
 
 <dl>
-    <dt><code>class</code> - <a href="./Parameters#Strings">string</a></dt>
+    <dt><code>class</code> - <a href="./Parameters#strings">string</a></dt>
     <dd>
         The fully-qualified name of the activity or service to start.
     </dd>
-    <dt><code>action</code> (optional) - <a href="./Parameters#Strings">string</a></dt>
+    <dt><code>action</code> (optional) - <a href="./Parameters#strings">string</a></dt>
     <dd>
         The intent action to use; what you'd pass to <code>intent.setAction(...)</code>. When not provided, no call to <code>intent.setAction(...)</code> will be made.
     </dd>
-    <dt><code>for_service</code> (optional) - <a href="./Parameters#Primitives">boolean</a></dt>
+    <dt><code>for_service</code> (optional) - <a href="./Parameters#primitives">boolean</a></dt>
     <dd>
         Whether or not to call <code>context.startService(intent)</code> instead of <code>context.startActivity(intent)</code> when the enclosed text is clicked.  Defaults to <code>false</code>.
     </dd>
-    <dt><code>x_[extraKey]</code> (optional) - <a href="./Parameters#Strings">string</a> or <a href="./Parameters#Primitives">primitive</a></dt>
+    <dt><code>x_[extraKey]</code> (optional) - <a href="./Parameters#strings">string</a> or <a href="./Parameters#primitives">primitive</a></dt>
     <dd>
         You may supply any number of these, where the name beyond <code>x_</code> will be used as the key when adding the value as an extra to the intent.  Depending on the type of the value provided, the appropriate <code>intent.put[Type]Extra(key, value)</code> method will be used.
     </dd>
@@ -122,15 +122,15 @@ At least one of the following is required:
 #### Parameters
 
 <dl>
-    <dt><code>res</code> - <a href="./Parameters#Resource Identifiers">resource identifier</a></dt>
+    <dt><code>res</code> - <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
     <dd>Drawable or mipmap resource identifier for the image.</dd>
-    <dt><code>url</code> - <a href="./Parameters#Strings">string</a></dt>
+    <dt><code>url</code> - <a href="./Parameters#strings">string</a></dt>
     <dd>Url for an image to use.</dd>
-    <dt><code>width</code> (optional) - <a href="./Parameters#Dimensions">dimension</a></dt>
+    <dt><code>width</code> (optional) - <a href="./Parameters#dimensions">dimension</a></dt>
     <dd>The width of the image when rendered with the string. If not provided, the intrinsic width of the image will be used.</dd>
-    <dt><code>height</code> (optional) - <a href="./Parameters#Dimensions">dimension</a></dt>
+    <dt><code>height</code> (optional) - <a href="./Parameters#dimensions">dimension</a></dt>
     <dd>The height of the image when rendered with the string. If not provided, the intrinsic height of the image will be used.</dd>
-    <dt><code>align</code> (optional) - <a href="./Parameters#Strings">string</a></dt>
+    <dt><code>align</code> (optional) - <a href="./Parameters#strings">string</a></dt>
     <dd>Either `baseline` or `bottom`. When not provided, the default value is `baseline`.</dd>
 </dl>
 
