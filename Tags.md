@@ -24,6 +24,12 @@ SRML comes with several pre-defined tags. Learn how to use them here!
 <string name="struck_through">Here's some {{strike}}struck-through text{{/strike}}!</string>
 ```
 
+### Code
+
+```xml
+<string name="code">Say hello, code: {{code}}Hello World!{{/code}}</string>
+```
+
 ### Color
 
 #### Parameters
@@ -31,13 +37,13 @@ SRML comes with several pre-defined tags. Learn how to use them here!
 At least one of the following is required:
 
 <dl>
-    <dt><code>fg</code></dt>
+    <dt><code>fg</code> - <a href="./Parameters#Color Value">color</a></dt>
     <dd>
-        The foreground color of the text. One of the supported <a href="./Parameters#Color Values">color value formats</a>
+        The foreground color of the text.
     </dd>
-    <dt><code>bg</code></dt>
+    <dt><code>bg</code> - <a href="./Parameters#Color Value">color</a></dt>
     <dd>
-        The background color of the text. One of the supported <a href="./Parameters#Color Values">color value formats</a>
+        The background color of the text.
     </dd>
 </dl>
 
@@ -51,6 +57,103 @@ At least one of the following is required:
     Here's some {{color bg=#000}}gray-highlighted text{{/color}}!
 </string>
 <string name="fgbg_color">
-    Here's some {{color fg=#0000FF bg=#AAFFFF00}}ugly blue text on a transparent yellow background{{/color}}!
+    Here's some {{color fg=#0000FF bg=#AAFFFF00}}ugly blue text on a transparent
+    yellow background{{/color}}!
+</string>
+```
+
+### Link
+
+#### Parameters
+
+<dl>
+    <dt><code>url</code> - <a href="./Parameters#Strings">string</a></dt>
+    <dd>The URL for the Link.. clearly.</dd>
+</dl>
+
+#### Example
+
+```xml
+<string name="link">Click {{link url=http://srml.jasonwyatt.co}}here{{/link}} for more...</string>
+```
+
+### Intent
+
+#### Parameters
+
+<dl>
+    <dt><code>class</code> - <a href="./Parameters#Strings">string</a></dt>
+    <dd>
+        The fully-qualified name of the activity or service to start.
+    </dd>
+    <dt><code>action</code> (optional) - <a href="./Parameters#Strings">string</a></dt>
+    <dd>
+        The intent action to use; what you'd pass to <code>intent.setAction(...)</code>. When not provided, no call to <code>intent.setAction(...)</code> will be made.
+    </dd>
+    <dt><code>for_service</code> (optional) - <a href="./Parameters#Primitives">boolean</a></dt>
+    <dd>
+        Whether or not to call <code>context.startService(intent)</code> instead of <code>context.startActivity(intent)</code> when the enclosed text is clicked.  Defaults to <code>false</code>.
+    </dd>
+    <dt><code>x_[extraKey]</code> (optional) - <a href="./Parameters#Strings">string</a> or <a href="./Parameters#Primitives">primitive</a></dt>
+    <dd>
+        You may supply any number of these, where the name beyond <code>x_</code> will be used as the key when adding the value as an extra to the intent.  Depending on the type of the value provided, the appropriate <code>intent.put[Type]Extra(key, value)</code> method will be used.
+    </dd>
+</dl>
+
+#### Examples
+
+```xml
+<string name="activity">
+    Click {{intent class=com.company.ActivityClass}}here{{/intent}} to launch
+    an activity.
+</string>
+<string name="service">
+    Click {{intent class=com.company.ServiceClass for_service=true}}here{{/intent}}
+    to launch a service.
+</string>
+<string name="activity_with_extras">
+    Click {{intent class=com.company.ActivityClass x_title=`hello world` x_num=int(42)}}here{{/intent}}
+    to launch an activity with string and integer extras.
+</string>
+```
+
+### Drawable
+
+#### Parameters
+
+<dl>
+    <dt><code>res</code> - <a href="./Parameters#Resource Identifiers">resource identifier</a></dt>
+    <dd>Drawable or mipmap resource identifier for the image.</dd>
+    <dt><code>url</code> - <a href="./Parameters#Strings">string</a></dt>
+    <dd>Url for an image to use.</dd>
+    <dt><code>width</code> (optional) - <a href="./Parameters#Dimensions">dimension</a></dt>
+    <dd>The width of the image when rendered with the string. If not provided, the intrinsic width of the image will be used.</dd>
+    <dt><code>height</code> (optional) - <a href="./Parameters#Dimensions">dimension</a></dt>
+    <dd>The height of the image when rendered with the string. If not provided, the intrinsic height of the image will be used.</dd>
+    <dt><code>align</code> (optional) - <a href="./Parameters#Strings">string</a></dt>
+    <dd>Either `baseline` or `bottom`. When not provided, the default value is `baseline`.</dd>
+</dl>
+
+##### Notes
+
+* *One* of `res` or `url` is required.
+* If `url` is provided, you must be sure a `SRMLImageLoader` has been passed to `SRML.setImageLoader()` before attempting to use the string resource.
+* Don't forget the empty space before the end of the tag: `{{drawable ... /}}`
+* The drawable tag can take some time to run, so it's best to use sparingly. Consider using one of the `android:drawable[Left|Right|Start|End]` attributes on your `TextView` where possible.
+
+#### Examples
+
+```xml
+<string name="drawable_resource">
+    Look at this icon: {{drawable res=R.drawable.my_icon /}}
+</string>
+<string name="drawable_resource_with_size">
+    Look at this icon: {{drawable res=R.drawable.my_icon width=16sp height=16sp /}}
+</string>
+<string name="drawable_resource_with_alignment">
+    Look at this icon: {{drawable res=R.drawable.my_icon align=bottom /}}
+</string>
+<string name="drawable_url">
+    Look at this image: {{drawable url=http://website.com/img.png /}}
 </string>
 ```
