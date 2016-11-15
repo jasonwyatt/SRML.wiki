@@ -1,1 +1,8 @@
 * [Setup](Setup)
+* [Tags](Tags)
+  * [Bold](Tags#Bold)
+  * [Italic](Tags#Italic)
+  * [Underline](Tags#Italic)
+  * [Strikethrough](Tags#Strikethrough)
+  * [Color](Tags#Color)
+* [Parameter Types](Parameters)
