@@ -5,7 +5,8 @@ Values for parameters which require colors can take any of the following forms:
 <dl>
     <dt>Three-digit hex: <code>#123</code></dt>
     <dd>
-        This is a shorthand format for expressing full-opacity colors. (<code>#123</code> expands to <code>#112233</code>)
+        This is a shorthand format for expressing full-opacity colors.<br/>
+        For example: <code>#123</code> expands to <code>#112233</code>
     </dd>
     <dt>Six-digit hex: <code>#123456</code></dt>
     <dd>
