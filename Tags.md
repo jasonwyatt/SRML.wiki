@@ -24,6 +24,18 @@ SRML comes with several pre-defined tags. Learn how to use them here!
 <string name="struck_through">Here's some {{strike}}struck-through text{{/strike}}!</string>
 ```
 
+## Superscript
+
+```xml
+<string name="superscript">Superscript is when text{{sup}}rises above{{/sup}}...</string>
+```
+
+## Subscript
+
+```xml
+<string name="subscript">Subscript is when text{{sub}}gets deeper{{/sub}}...</string>
+```
+
 ## Code
 
 ```xml
