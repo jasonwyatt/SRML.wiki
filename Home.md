@@ -1,4 +1,4 @@
-Welcome to the SRML wiki!
+# ![Logo](images/logo.png) Welcome to the SRML wiki!
 
 * [Setup](Setup)
 * [Tags](Tags)
