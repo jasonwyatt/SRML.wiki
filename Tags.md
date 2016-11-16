@@ -84,6 +84,14 @@ At least one of the following is required:
 <dl>
     <dt><code>url</code> - <a href="./Parameters#strings">string</a></dt>
     <dd>The URL for the Link.. clearly.</dd>
+    <dt><code>color</code> (optional) - <a href="./Parameters#color-values">color</a> or <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
+    <dd>
+        The foreground color of the link text, defaults to the TextView's <code>android:linkTextColor</code> value. 
+    </dd>
+    <dt><code>underline</code> (optional) - <a href="./Parameters#primitives">boolean</a></dt>
+    <dd>
+        When true, the link text will be underlined.  Defaults to <code>true</code>.
+    </dd>
 </dl>
 
 ### Example
@@ -108,6 +116,14 @@ At least one of the following is required:
     <dt><code>for_service</code> (optional) - <a href="./Parameters#primitives">boolean</a></dt>
     <dd>
         Whether or not to call <code>context.startService(intent)</code> instead of <code>context.startActivity(intent)</code> when the enclosed text is clicked.  Defaults to <code>false</code>.
+    </dd>
+    <dt><code>color</code> (optional) - <a href="./Parameters#color-values">color</a> or <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
+    <dd>
+        The foreground color of the intent text, defaults to the TextView's <code>android:linkTextColor</code> value. 
+    </dd>
+    <dt><code>underline</code> (optional) - <a href="./Parameters#primitives">boolean</a></dt>
+    <dd>
+        When true, the intent text will be underlined.  Defaults to <code>true</code>.
     </dd>
     <dt><code>x_[extraKey]</code> (optional) - <a href="./Parameters#strings">string</a> or <a href="./Parameters#primitives">primitive</a></dt>
     <dd>
