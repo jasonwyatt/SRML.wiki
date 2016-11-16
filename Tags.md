@@ -49,11 +49,11 @@ SRML comes with several pre-defined tags. Learn how to use them here!
 At least one of the following is required:
 
 <dl>
-    <dt><code>fg</code> - <a href="./Parameters#color-values">color</a></dt>
+    <dt><code>fg</code> - <a href="./Parameters#color-values">color</a> or <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
     <dd>
         The foreground color of the text.
     </dd>
-    <dt><code>bg</code> - <a href="./Parameters#color-values">color</a></dt>
+    <dt><code>bg</code> - <a href="./Parameters#color-values">color</a> or <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
     <dd>
         The background color of the text.
     </dd>
@@ -71,6 +71,9 @@ At least one of the following is required:
 <string name="fgbg_color">
     Here's some {{color fg=#0000FF bg=#AAFFFF00}}ugly blue text on a transparent
     yellow background{{/color}}!
+</string>
+<string name="fg_color_res">
+    Here's some {{color fg=R.color.red}}red text{{/color}}!
 </string>
 ```
 
