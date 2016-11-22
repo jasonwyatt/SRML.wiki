@@ -9,6 +9,7 @@
   * [Subscript](Tags#subscript)
   * [Code](Tags#code)
   * [Color](Tags#color)
+  * [Font](Tags#font)
   * [Link](Tags#link)
   * [Intent](Tags#intent)
   * [Drawable](Tags#drawable)

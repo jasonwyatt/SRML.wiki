@@ -77,6 +77,55 @@ At least one of the following is required:
 </string>
 ```
 
+## Font (since 0.6.0)
+
+### Parameters
+
+<dl>
+    <dt><code>fg</code> (optional) - <a href="./Parameters#color-values">color</a> or <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
+    <dd>
+        The foreground color of the text.
+    </dd>
+    <dt><code>bg</code> (optional) - <a href="./Parameters#color-values">color</a> or <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
+    <dd>
+        The background color of the text.
+    </dd>
+    <dt><code>style</code> (optional) - flags</dt>
+    <dd>
+        One or more of the following, separated by <code>|</code>'s:
+        <ul>
+            <li><code>bold</code></li>
+            <li><code>italic</code></li>
+            <li><code>underline</code></li>
+            <li><code>strike</code> - strikethrough text</li>
+            <li><code>super</code> - superscript</li>
+            <li><code>sub</code> - subscript</li>
+        </ul>
+    </dd>
+    <dt><code>size</code> (optional) - <a href="./Parameters#dimensions">dimension</a></dt>
+    <dd>The text size.</dd>
+    <dt><code>line_height</code> (optional) - <a href="./Parameters#dimensions">dimension</a></dt>
+    <dd>The line height for the text.</dd>
+    <dt><code>letter_spacing</code> (optional) - non-negative float</dt>
+    <dd>The the spacing between the characters. (in fractions of ems)</dd>
+    <dt><code>typeface</code> (optional) - string</dt>
+    <dd>The typeface of the text, should be accessible via <code>Typeface.create()</code>. Examples include: "sans-serif", "serif", and "monospace".</dd>
+    <dt><code>text_appearance</code> (optional) -
+<a href="./Parameters#resource-identifiers">resource identifier</a></dt>
+    <dd>A <code>style</code> resource identifier for the TextAppearance to use.</dd>
+</dl>
+
+### Examples
+
+```xml
+<string name="font_params">
+    {{font fg=#CCC size=25sp letter_spacing=0.5}}Some large, spaced, gray text{{/font}}
+</string>
+<string name="font_textApp">
+    {{font text_appearance=R.style.myTextAppearance}}Text with myTextAppearance styling{{/font}}
+</string>
+```
+
 ## Link
 
 ### Parameters
@@ -86,7 +135,7 @@ At least one of the following is required:
     <dd>The URL for the Link.. clearly.</dd>
     <dt><code>color</code> (optional) - <a href="./Parameters#color-values">color</a> or <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
     <dd>
-        The foreground color of the link text, defaults to the TextView's <code>android:linkTextColor</code> value. 
+        The foreground color of the link text, defaults to the TextView's <code>android:linkTextColor</code> value.
     </dd>
     <dt><code>underline</code> (optional) - <a href="./Parameters#primitives">boolean</a></dt>
     <dd>
@@ -119,7 +168,7 @@ At least one of the following is required:
     </dd>
     <dt><code>color</code> (optional) - <a href="./Parameters#color-values">color</a> or <a href="./Parameters#resource-identifiers">resource identifier</a></dt>
     <dd>
-        The foreground color of the intent text, defaults to the TextView's <code>android:linkTextColor</code> value. 
+        The foreground color of the intent text, defaults to the TextView's <code>android:linkTextColor</code> value.
     </dd>
     <dt><code>underline</code> (optional) - <a href="./Parameters#primitives">boolean</a></dt>
     <dd>
