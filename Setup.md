@@ -13,6 +13,6 @@ Next, simply add SRML to your app module's `build.gradle` dependency list:
 
 ```groovy
 dependencies {
-    compile 'com.github.jasonwyatt:SRML:0.5'
+    compile 'com.github.jasonwyatt:SRML:0.6.0'
 }
 ```
