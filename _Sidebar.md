@@ -1,4 +1,5 @@
 * [Setup](Setup)
+* [Usage](Usage)
 * [Tags](Tags)
   * [Bold](Tags#bold)
   * [Italic](Tags#italic)
