@@ -34,7 +34,9 @@ If you want to skip having to call out to `SRML.getString()` and your use case i
 If you want SRML to skip sanitization of `formatArgs` values, wrap them in `SafeString`:
 
 ```java
-SRML.getString(context, R.string.my_parameterized_string, new SafeString("please {{b}}mark this up{{/b}}"));
+SRML.getString(context,
+               R.string.my_parameterized_string,
+               new SafeString("please {{b}}mark this up{{/b}}"));
 ```
 
 If you do not use a `SafeString`, the SRML tags will be escaped before the string is marked up, and your view will show the SRML tags, not the marked-up content.
