@@ -77,7 +77,9 @@ At least one of the following is required:
 </string>
 ```
 
-## Font (since 0.6.0)
+## Font
+
+Since 0.6.0
 
 ### Parameters
 
